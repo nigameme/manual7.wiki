@@ -1,3 +1,6 @@
+こちらのサイトで販売中です。  
+https://fril.jp/shop/e468ecf70e63793cecad9ad3131d4d22
+
 ## 各部名称
 ![](https://i.imgur.com/YoLcVZL.jpg)
 - **ボタン**<br>
