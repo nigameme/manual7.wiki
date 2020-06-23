@@ -1,5 +1,4 @@
-こちらのサイトで販売中です。  
-https://fril.jp/shop/e468ecf70e63793cecad9ad3131d4d22
+[こちら](https://fril.jp/shop/e468ecf70e63793cecad9ad3131d4d22  )のサイトで販売中です。  
 自動化装置の更新サービスを開始致しました。  
 [こちら](https://page.auctions.yahoo.co.jp/jp/auction/f437251689)からご注文頂けます。
 ## 各部名称
