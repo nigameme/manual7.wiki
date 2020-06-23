@@ -1,5 +1,5 @@
 自動化装置の更新サービスを開始致しました。  
-[こちら](https://page.auctions.yahoo.co.jp/jp/auction/f437251689)からご注文頂けます。
+[こちら](https://auctions.yahoo.co.jp/seller/minoru_0873)からご注文頂けます。
 ## 各部名称
 ![](https://i.imgur.com/YoLcVZL.jpg)
 - **ボタン**<br>
